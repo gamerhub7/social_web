@@ -176,38 +176,7 @@ Login with admin credentials to access:
 - **Post Management**: View all posts, delete any post
 - **Statistics**: Platform metrics and analytics
 
----
 
-## 🏗️ Project Structure
-
-```
-project/
-├── app/
-│   ├── api/                    # API routes
-│   │   ├── auth/              # Authentication endpoints
-│   │   ├── users/             # User management
-│   │   ├── posts/             # Post CRUD
-│   │   ├── feed/              # Personalized feed
-│   │   ├── notifications/     # Notifications
-│   │   └── admin/             # Admin endpoints
-│   ├── auth/                  # Auth pages (login, register)
-│   ├── dashboard/             # Protected app pages
-│   └── layout.tsx             # Root layout
-├── components/
-│   ├── ui/                    # shadcn/ui components
-│   ├── post-card.tsx          # Post display component
-│   ├── comment-list.tsx       # Comments component
-│   └── notification-bell.tsx  # Real-time notifications
-├── lib/
-│   ├── supabase.ts            # Supabase client
-│   ├── auth.ts                # Auth utilities
-│   ├── middleware.ts          # API middleware
-│   └── auth-context.tsx       # Auth state management
-├── DATABASE_INIT.sql          # Database schema
-└── .env.local                 # Environment variables
-```
-
----
 
 ## 🔌 API Reference
 
@@ -333,43 +302,6 @@ project/
 - **Code Splitting**: Next.js automatic code splitting
 
 ---
-
-## 🚢 Deployment
-
-### Deploy to Vercel (Recommended)
-
-1. Push your code to GitHub
-2. Go to [Vercel](https://vercel.com)
-3. Click "New Project"
-4. Import your repository
-5. Add environment variables (same as `.env.local`)
-6. Click "Deploy"
-
-### Environment Variables for Production
-
-Make sure to set these in Vercel:
-- `NEXT_PUBLIC_SUPABASE_URL`
-- `NEXT_PUBLIC_SUPABASE_ANON_KEY`
-- `SUPABASE_SERVICE_ROLE_KEY`
-- `SUPABASE_JWT_SECRET`
-- `JWT_SECRET` (use a strong random value!)
-- `JWT_REFRESH_SECRET` (use a strong random value!)
-- `SETUP_KEY` (use a strong random value!)
-
-### Post-Deployment Checklist
-
-- [ ] Run database initialization SQL
-- [ ] Enable Realtime for tables
-- [ ] Create storage bucket and policies
-- [ ] Initialize admin account
-- [ ] Test authentication flow
-- [ ] Test all features
-- [ ] Set up monitoring/logging
-- [ ] Configure custom domain
-- [ ] Enable SSL/HTTPS
-
----
-
 ## 🐛 Troubleshooting
 
 ### "Failed to fetch comments" or 500 errors
@@ -396,16 +328,6 @@ Make sure to set these in Vercel:
 - Token may have expired - try logging in again
 - Check that the token is valid and not blacklisted
 
----
-
-## 📚 Additional Documentation
-
-- **[SETUP.md](./SETUP.md)** - Detailed setup instructions
-- **[PROJECT_STRUCTURE.md](./PROJECT_STRUCTURE.md)** - Complete project documentation
-- **[SUPABASE_STORAGE_SETUP.md](./SUPABASE_STORAGE_SETUP.md)** - Storage configuration guide
-- **[DATABASE_INIT.sql](./DATABASE_INIT.sql)** - Database schema
-
----
 
 ## 🎯 Future Enhancements
 
@@ -419,17 +341,7 @@ Make sure to set these in Vercel:
 - [ ] Repost/share functionality
 - [ ] Mobile app (React Native)
 
----
 
-## 📄 License
-
-This project is open source and available under the [MIT License](LICENSE).
-
----
-
-## 🤝 Contributing
-
-Contributions are welcome! Please feel free to submit a Pull Request.
 
 ---
 
@@ -450,6 +362,5 @@ For issues or questions:
 - [shadcn/ui](https://ui.shadcn.com) - Beautiful UI Components
 - [Tailwind CSS](https://tailwindcss.com) - Utility-First CSS Framework
 
----
 
-**Built with ❤️ using Next.js and Supabase**
+
